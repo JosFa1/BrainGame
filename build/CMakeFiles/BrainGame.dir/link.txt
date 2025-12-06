@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -Wl,--dependency-file=CMakeFiles/BrainGame.dir/link.d CMakeFiles/BrainGame.dir/main.cpp.o -o BrainGame  /lib/libvulkan.so /usr/lib/libglfw.so.3.4

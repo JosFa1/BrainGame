@@ -1,0 +1,3 @@
+/home/josfa/BrainGame/build/CMakeFiles/BrainGame.dir
+/home/josfa/BrainGame/build/CMakeFiles/edit_cache.dir
+/home/josfa/BrainGame/build/CMakeFiles/rebuild_cache.dir

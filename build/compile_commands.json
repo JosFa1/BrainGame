@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/josfa/BrainGame/build",
+  "command": "/usr/bin/c++ -DGLFW_INCLUDE_VULKAN -I/home/josfa/BrainGame -g -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/BrainGame.dir/main.cpp.o -c /home/josfa/BrainGame/main.cpp",
+  "file": "/home/josfa/BrainGame/main.cpp",
+  "output": "CMakeFiles/BrainGame.dir/main.cpp.o"
+}
+]
